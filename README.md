@@ -3,7 +3,7 @@
 <p align="center">
   
 <div align="center">
-  <a href="https://rentry.co/xanaxtasy">rentry</a>　♡
+  <a href="https://rentry.co/xanaxtasy">rentry</a>　“(ノ _ <,, )
 　<a href="https://xanaxtasy.atabook.org/">atabook</a>￴
 </div>
 　
